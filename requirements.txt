@@ -1,0 +1,13 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+fastapi
+uvicorn[standard]
+psycopg2-binary
+python-dotenv
+celery
+redis
+sqlalchemy
+django-cloudinary-storage
+cloudinary
